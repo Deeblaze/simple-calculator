@@ -1,0 +1,47 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: black;
+  color: white;
+}
+
+.main{
+  text-align: center;
+  padding: 10px  0;
+}
+
+.inputs{
+  display: flex;
+  flex-direction: column;
+
+}
+
+.operand{
+  margin: 10px 0;
+  padding: 10px 100px;
+  border-radius: 5px;
+  text-align: center;
+  border: none;
+  outline: none;
+}
+#calculate{
+  padding: 15px;
+  border: 2px solid grey;
+  cursor: pointer;
+}
+
+#operations{
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  border: none;
+  outline: none;
+}
